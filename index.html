@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff9ecf,#ffd6e7);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+width:90%;
+max-width:350px;
+animation:fade 1.5s;
+}
+
+img{
+width:220px;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+h1{
+color:#ff2d75;
+}
+
+p{
+color:#555;
+line-height:1.6;
+}
+
+button{
+background:#ff2d75;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+margin-top:15px;
+}
+
+button:hover{
+background:#ff0d5f;
+}
+
+.heart{
+position:absolute;
+color:red;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(110vh);}
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(.8);}
+to{opacity:1;transform:scale(1);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="https://picsum.photos/300/400" id="photo">
+
+<h1>🎉 Happy Birthday<br>NURHANIS ELLYSHA ❤️</h1>
+
+<p>
+Happy Birthday Sayang ❤️<br><br>
+
+Semoga dipanjangkan umur,
+dimurahkan rezeki,
+sentiasa diberi kesihatan,
+dipermudahkan segala urusan
+dan sentiasa bahagia.
+
+<br><br>
+
+I Love You Sayang 🥰
+</p>
+
+<button onclick="window.open('https://youtu.be/oHg5SJYRHA0','_blank')">
+🎵 Play Music
+</button>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.innerHTML="❤️";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+</body>
+</html>
